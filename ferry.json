@@ -1,5 +1,18 @@
 {
-  "ports": "socialiteproviders/manager",
+  "ports": [
+    "socialiteproviders/manager",
+    "socialiteproviders/facebook",
+    "socialiteproviders/linkedin",
+    "socialiteproviders/discord",
+    "socialiteproviders/gitlab",
+    "socialiteproviders/slack",
+    "socialiteproviders/twitch",
+    "socialiteproviders/spotify",
+    "socialiteproviders/yandex",
+    "socialiteproviders/vkontakte",
+    "socialiteproviders/microsoft-azure",
+    "socialiteproviders/telegram"
+  ],
   "parity": "early",
   "missing": [
     "Sign in with Apple",
