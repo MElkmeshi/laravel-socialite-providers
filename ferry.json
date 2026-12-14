@@ -1,0 +1,16 @@
+{
+  "ports": "socialiteproviders/manager",
+  "parity": "early",
+  "missing": [
+    "Sign in with Apple",
+    "Twitter / X over OAuth 1.0a (socialiteproviders/twitter)",
+    "Telegram Mini Apps (socialiteproviders/telegram-web-app)",
+    "VKontakte email address",
+    "Slack classic mode (identity scopes, bot scopes)",
+    "Facebook Limited Login (userFromToken with a nonce)",
+    "Facebook fields(), asPopup(), reRequest() and usingGraphVersion()",
+    "Azure PROXY setting",
+    "HTTP Basic client authentication for confidential X apps",
+    "The other ~270 SocialiteProviders (Okta, Keycloak, Auth0, Zoho, Instagram, Reddit, Steam, Bitbucket, Dropbox, PayPal, …)"
+  ]
+}
